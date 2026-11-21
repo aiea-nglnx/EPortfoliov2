@@ -277,199 +277,206 @@
 	<section class="project-section" id="Projects">	
 		<svg class="project-bg" width="100%" height="100%" id="svg" viewBox="0 0 1440 490" xmlns="http://www.w3.org/2000/svg" class="transition duration-300 ease-in-out delay-150"><defs><linearGradient id="gradient" x1="0%" y1="50%" x2="100%" y2="50%"><stop offset="5%" stop-color="#f0d1e0"></stop><stop offset="95%" stop-color="#e4d8d8"></stop></linearGradient></defs><path d="M 0,500 L 0,275 C 136.2666666666667,301.26666666666665 272.5333333333334,327.53333333333336 452,315 C 631.4666666666666,302.46666666666664 854.1333333333334,251.1333333333333 1026,213 C 1197.8666666666666,174.8666666666667 1318.9333333333334,149.93333333333334 1440,125 L 1440,500 L 0,500 Z" stroke="none" stroke-width="0" fill="url(#gradient)" fill-opacity="0.53" class="transition-all duration-300 ease-in-out delay-150 path-0" transform="rotate(-180 720 250)"></path><defs><linearGradient id="gradient" x1="0%" y1="50%" x2="100%" y2="50%"><stop offset="5%" stop-color="#f0d1e0"></stop><stop offset="95%" stop-color="#e4d8d8"></stop></linearGradient></defs><path d="M 0,500 L 0,441 C 180.5333333333333,463.5333333333333 361.0666666666666,486.06666666666666 535,458 C 708.9333333333334,429.93333333333334 876.2666666666669,351.26666666666665 1026,315 C 1175.7333333333331,278.73333333333335 1307.8666666666666,284.8666666666667 1440,291 L 1440,500 L 0,500 Z" stroke="none" stroke-width="0" fill="url(#gradient)" fill-opacity="1" class="transition-all duration-300 ease-in-out delay-150 path-1" transform="rotate(-180 720 250)"></path></svg>
 
+		<div class="projects-inner">
+			<div class="projects-header">
+				<span class="kicker">01 | SELECTED WORKS | 2025-2026</span>
+				<h1 class="title">Around We Go</h1>
+				<p class="subtitle">A few things I've built and contributed to</p>
+			</div>
 
-		<div class="projects-header">
-			<span class="years">2025-2026</span>
-			<h1 class="title">Current Projects</h1>
-			<p class="subtitle">A few things I've built and contributed to</p>
+			<div class="projects-layout">
+				<ol class="projects-list" aria-label="Where to Next?">
+					<li>
+						<button class="project is-active" type="button" data-project-index="0" aria-pressed="true">
+							<span class="p-number">01</span>
+							<span class="project-name">Boardriders Hawai'i
+								<small>Commerce · Live Site</small>
+							</span>
+							<span class="project-arrow" aria-hidden="true">↗</span>
+						</button>
+					</li>
+					<li>
+						<button class="project" type="button" data-project-index="1" aria-pressed="false">
+							<span class="p-number">02</span>
+							<span class="project-name">Smellcast
+								<small>SanD Hacks Fall 2026 · Live Site</small>
+							</span>
+							<span class="project-arrow" aria-hidden="true">↗</span>
+						</button>
+					</li>
+					<li>
+						<button class="project" type="button" data-project-index="2" aria-pressed="false">
+							<span class="p-number">03</span>
+							<span class="project-name">MAKFR
+								<small>HACC Fall 2025 · AI Reviewer & Application </small>
+							</span>
+							<span class="project-arrow" aria-hidden="true">↗</span>
+						</button>
+					</li>
+					<li>
+						<button class="project" type="button" data-project-index="3" aria-pressed="false">
+							<span class="p-number">04</span>
+							<span class="project-name">Fishline Futures
+								<small>Congressional App Challenge Fall 2025 · Concept</small>
+							</span>
+							<span class="project-arrow" aria-hidden="true">↗</span>
+						</button>
+					</li>
+				</ol>
 
+				<div class="project-showcase">
+					<div class="project-stage is-changing" id="project-stage" aria-label="Interactive Project Previews">
+						<a class="stack-link" id="stack-link"
+             			href="https://boardridershawaii.com/"
+             			target="_blank" rel="noopener noreferrer"
+             			aria-label="Open Boardriders Hawaii live site">
+
+	           				<figure class="stack-card" data-stack-card="0" data-stack-depth="0">
+	           					<div class="project-preview">
+		           				 	<img src="Public/pictures/boardriders.png" alt="Boardriders Hawaii website preview">
+		              				<span class="stack-card-caption">BOARDRIDERS · DREAM OF THINGS</span>
+		              			</div>
+	            			</figure>
+
+	            			<figure class="stack-card" data-stack-card="1" data-stack-depth="1" aria-hidden="true">
+	           				 	<img src="" alt="Smellcast preview">
+	              				<span class="stack-card-caption">SMELLCAST · KNOW BEFORE THE SMELL</span>
+	            			</figure>
+	            			<figure class="stack-card" data-stack-card="2" data-stack-depth="2" aria-hidden="true">
+	           				 	<img src="" alt="MAKFR preview">
+	              				<span class="stack-card-caption">MAKFR · AI HIRING WORKFLOW</span>
+	            			</figure>
+	            			<figure class="stack-card" data-stack-card="3" data-stack-depth="3" aria-hidden="true">
+	           				 	<img src="" alt="Fishlines preview">
+	              				<span class="stack-card-caption">FISHLINE FUTURES · KONOHIKI</span>
+	            			</figure>
+	            		</a>
+	            		<span class="stage-note" id="stage-note">
+	            			01 — 04 <span>SELECT A PROJECT</span>
+	            		</span>
+					</div>
+
+					<div class="project-details" data-project-details="0" aria-live="polite">
+						<div class="project-detailtop">
+							<span class="detail-type" id="detail-type">
+								FRONTEND & UI · LIVE COMPANY SITE
+							</span>
+							<div class="project-tech">
+								<div class="pill">Shopify Liquid<i class="fa-brands fa-shopify" id="project-icon"></i></div>
+								<div class="pill">HTML<i class="fa-brands fa-html5" id="project-icon"></i></div>	
+								<div class="pill">CSS<i class="fa-brands fa-css3-alt" id="project-icon"></i></div>
+								<div class="pill">JavaScript<i class="fa-brands fa-js" id="project-icon"></i></div>	
+							</div>
+						</div>
+						<h3 id="detail-title">Boardriders Hawai'i</h3>
+						<p id="detail-summary">
+							An all-in-one landing page for for a flagship retail store in Waikiki, O'ahu, Hawai'i, "Boardriders Hawai'i," which is a partnership between Authentic Brands Group and BR Japan.
+						</p>
+
+						<a id="detail-link" class="detail-link"
+			             href="https://boardridershawaii.com/"
+			             target="_blank" rel="noopener noreferrer">
+			            Visit live site <span aria-hidden="true">↗</span>
+			          </a>
+
+					</div>
+
+					<div class="project-details" data-project-details="1" hidden aria-live="polite">
+						<div class="project-detailtop">
+							<span class="detail-type" id="detail-type">
+								FRONTEND & UI · LIVE DOMAIN
+							</span>
+							<div class="project-tech">
+								<div class="pill">Gemini<img src="https://simpleicons.org/icons/googlegemini.svg" id="project-iconimg"></div>
+								<div class="pill">Tiger Data<i class="fa-brands fa-html5" id="project-icon"></i></div>	
+								<div class="pill">Bright Data<i class="fa-brands fa-css3-alt" id="project-icon"></i></div>
+								<div class="pill">React<i class="fa-brands fa-react" id="project-icon"></i></div>
+								<div class="pill">Figma<i class="fa-brands fa-figma" id="project-icon"></i></div>
+								<div class="pill">Docker<i class="fa-brands fa-docker" id="project-icon"></i></div>	
+							</div>
+						</div>
+						<h3 id="detail-title">Smellcast</h3>
+						<p id="detail-summary">
+							Inspired by Imperial Beach and San Ysidro, sewage in the Tijuana River. Experimental street-level forecasting of hydrogen sulfide (H₂S) across the South Bay of San Diego for the next 24 hours.
+						</p>
+
+						<a id="detail-link" class="detail-link"
+			             href="https://smellcast.us/"
+			             target="_blank" rel="noopener noreferrer">
+			            Visit live site <span aria-hidden="true">↗</span>
+			          	</a>
+			          	<a id="detail-link" class="detail-link"
+			             href="https://github.com/galacticaledge/sandhacks-2026.git"
+			             target="_blank" rel="noopener noreferrer">
+			            Visit Git Repo <span aria-hidden="true">↗</span>
+			          	</a>
+			          	<a id="detail-link" class="detail-link"
+			             href=""
+			             target="_blank" rel="noopener noreferrer">
+			            Figma <span aria-hidden="true">↗</span>
+			          	</a>
+
+					</div>
+					<div class="project-details" data-project-details="2" hidden aria-live="polite">
+						<div class="project-detailtop">
+							<span class="detail-type" id="detail-type">
+								FRONTEND & PITCH · HAWAI'I ANNUAL CODE CHALLENGE
+							</span>
+							<div class="project-tech">
+								<div class="pill">Gemini<img src="https://simpleicons.org/icons/googlegemini.svg" id="project-iconimg"></div>
+								<div class="pill">TypeScript<i class="fa-brands fa-typescript" id="project-icon"></i></div>
+								<div class="pill">Firebase<img src="https://simpleicons.org/icons/firebase.svg" id="project-iconimg"></div>
+								<div class="pill">React<i class="fa-brands fa-react" id="project-icon"></i></div>
+								<div class="pill">NodeJS<i class="fa-brands fa-node" id="project-icon"></i></div>
+								<div class="pill">Tailwind<i class="fa-brands fa-tailwind-css" id="project-icon"></i></div>
+							</div>
+						</div>
+						<h3 id="detail-title">MAKFR</h3>
+						<p id="detail-summary">
+							This streamlines the outdated hiring process by using AI to simplify applications, summarize resumes, and support faster, clearer decision‑making for employers and resume summarization for faster applicant evaluation.
+						</p>
+
+			          	<a id="detail-link" class="detail-link"
+			             href="https://github.com/HACC25/MAKFR.git"
+			             target="_blank" rel="noopener noreferrer">
+			            Visit Git Repo <span aria-hidden="true">↗</span>
+			          	</a>
+					</div>
+
+					<div class="project-details" data-project-details="3" hidden aria-live="polite">
+						<div class="project-detailtop">
+							<span class="detail-type" id="detail-type">
+								FRONTEND & BACKEND · CONGRESSIONAL APP CHALLENGE
+							</span>
+							<div class="project-tech">
+								<div class="pill">HTML<i class="fa-brands fa-html5" id="project-icon"></i></div>	
+								<div class="pill">CSS<i class="fa-brands fa-css3-alt" id="project-icon"></i></div>	
+								<div class="pill">JavaScript<i class="fa-brands fa-js" id="project-icon"></i></div>
+								<div class="pill">Leaflet.js (Map)<i class="fa-solid fa-leaf" id="project-icon"></i></div>	
+								<div class="pill">GeoJSON (Data)<i class="fa-solid fa-map" id="project-icon"></i></div>
+							</div>
+						</div>
+						<h3 id="detail-title">Fishline Futures</h3>
+						<p id="detail-summary">
+							This streamlines the outdated hiring process by using AI to simplify applications, summarize resumes, and support faster, clearer decision‑making for employers and resume summarization for faster applicant evaluation.
+						</p>
+
+			          	<a id="detail-link" class="detail-link"
+			             href="https://github.com/aiea-nglnx/FishLine-Futures.git"
+			             target="_blank" rel="noopener noreferrer">
+			            Visit Git Repo <span aria-hidden="true">↗</span>
+			          	</a>
+			          	<a id="detail-link" class="detail-link"
+			             href="https://www.figma.com/design/Mjh0ymv1dPjx3v63bG81dF/CAC-App-Wireframes?node-id=0-1&t=szhuzieF1htwmlff-1"
+			             target="_blank" rel="noopener noreferrer">
+			            Figma <span aria-hidden="true">↗</span>
+			          	</a>
+					</div>
+				</div>
+
+			</div>
 		</div>
-
-		<div class="projects-row">
-
-			<article class="project-card">
-				<div class="project-content">
-					<div class="project-preview">
-						<a href="https://boardridershawaii.com/">
-							<img class="proj" src="Public/pictures/boardriders.png">
-						</a>
-					</div>
-
-					<div class="project-text"> 
-						<h3 class="project-title">Boardriders Hawaii Webpage</h3>
-
-						<div class="bar"></div>
-						<div class="project-tech">
-							<div class="pill">Shopify<i class="fa-brands fa-shopify" id="project-icon"></i></div>
-							<div class="pill">HTML<i class="fa-brands fa-html5" id="project-icon"></i></div>	
-							<div class="pill">CSS<i class="fa-brands fa-css3-alt" id="project-icon"></i></div>
-							<div class="pill">JavaScript<i class="fa-brands fa-js" id="project-icon"></i></div>	
-						</div>
-
-						<div class="project-info">
-							<p class="project-desc">An updated website with About, Brands, Location, and an all-in-one landing page for a flagship retail store in Waikiki, O'ahu, Hawai'i, "Boardriders Hawai'i," which is a partnership between Authentic Brands Group and BR Japan. The store features leading action sports and outdoor brands such as Quiksilver, Billabong, Volcom, Roxy, and RVCA.
-
-								<ul>	
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Used Shopify to launch the website, integrating custom Liquid code to customize its design and functionality.</li>
-				        		</ul>
-				        	</p>
-						</div>
-					</div>
-				</div>
-			</article>
-			<!-- CARD 1 -->
-			<article class="project-card">
-				<div class="project-content">
-					<div class="project-preview">
-						<a href="https://github.com/aiea-nglnx/EPortfoliov2.git" target="_blank">
-							<img class="proj" src="Public/pictures/homepage.png">
-						</a>
-					</div>
-					
-					<div class="project-text">
-						<h3 class="project-title">Electronic Portfolio 2.0</h3>
-
-						<div class="bar">
-						</div>
-						<div class="project-tech">
-							<div class="pill">HTML<i class="fa-brands fa-html5" id="project-icon"></i></div>	
-							<div class="pill">CSS<i class="fa-brands fa-css3-alt" id="project-icon"></i></div>	
-							<div class="pill">JavaScript<i class="fa-brands fa-js" id="project-icon"></i></div>
-						</div>
-
-						<div class="project-info">
-				        	<p class="project-desc">A portfolio that reflects my work, skills, previous activities, and current path I'm pursuing. I aim to enable digital interaction and translate it into practical design solutions through leadership and innovation.
-				        		<ul>	
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Updated layout featuring expanded content, refined visuals, and dynamic interactions</li>
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Modern redesign with new sections, improved content, and interactive UI elements</li>
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>New color palette with new design and clearer structure</li>
-				        		</ul>
-				        	</p>
-				        	<div class="project-links">
-				        		<a href="https://github.com/aiea-nglnx/EPortfoliov2.git" class="link-btn">View Code</a>
-				        	</div>
-				    	</div>
-					</div>
-				</div>
-			</article>
-
-			<article class="project-card">
-				<div class="project-content">
-					<div class="project-preview">
-						<a href="https://github.com/aiea-nglnx/FishLine-Futures.git" target="_blank">
-							<img class="proj" src="Public/pictures/fishlines.png">
-						</a>
-					</div>
-					
-					<div class="project-text">
-						<h3 class="project-title">Congressional App Challenge 2025 - Fishline Futures <span>(*Concept)</span></h3>
-
-						<div class="bar">
-						</div>
-						<div class="project-tech">
-							<div class="pill">HTML<i class="fa-brands fa-html5" id="project-icon"></i></div>	
-							<div class="pill">CSS<i class="fa-brands fa-css3-alt" id="project-icon"></i></div>	
-							<div class="pill">JavaScript<i class="fa-brands fa-js" id="project-icon"></i></div>
-							<div class="pill">Leaflet.js (Map)<i class="fa-solid fa-leaf" id="project-icon"></i></div>	
-							<div class="pill">GeoJSON (Data)<i class="fa-solid fa-map" id="project-icon"></i></div>
-							<div class="pill">QUARTER 2 2025<i class="fa-solid fa-dove" id="project-icon"></i></div>	
-
-						</div>
-
-						<div class="project-info">
-				        	<p class="project-desc">Fishline Futures is an interactive app where players act as traditional Hawaiian reef stewards (konohiki), making policy decisions to balance community needs with marine ecosystem protection. Users simulate real-world challenges like overfishing and reef degradation to see the long-term impacts of their choices on reef health and sustainability.
-				        		<ul>	
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Interactive polygon with embedded coordinates to define reef location</li>
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Update reef visuals dynamically to simulate reef zone severity</li>
-				        		</ul>
-				        	</p>
-				        	<div class="project-links">
-				        		<a href="https://github.com/aiea-nglnx/FishLine-Futures.git" class="link-btn">View Code</a>
-				        		<a href="https://www.figma.com/design/Mjh0ymv1dPjx3v63bG81dF/CAC-App-Wireframes?node-id=0-1&t=szhuzieF1htwmlff-1" class="link-btn">View Wireframes</a>
-				        	</div>
-				    	</div>
-					</div>
-				</div>
-			</article>
-
-			<article class="project-card">
-				<div class="project-content">
-					<div class="project-preview">
-						<a href="https://github.com/aiea-nglnx/DuckBlockChain.git" target="_blank">
-							<img class="proj" src="Public/pictures/projectBlock.png">
-						</a>
-					</div>
-					
-					<div class="project-text">
-						<h3 class="project-title">PP - Custom Blockchain / Cryptocurrency</h3>
-
-						<div class="bar">
-						</div>
-						<div class="project-tech">
-							<div class="pill">Java<i class="fa-brands fa-java" id="project-icon"></i></div>
-							<div class="pill">Gson (Library)<i class="fa-brands fa-java" id="project-icon"></i></div>
-							<div class="pill">Bouncy Castle (Library)<i class="fa-brands fa-java" id="project-icon"></i></div>		
-							<div class="pill">IntelliJ IDEA Editor <i class="fa-solid fa-window-maximize" id="project-icon"></i></div>
-							<div class="pill">SPRING 2026<i class="fa-solid fa-dove" id="project-icon"></i></div>		
-						</div>
-
-						<div class="project-info">
-				        	<p class="project-desc">A custom Java blockchain that securely generates wallets and cryptographic keys, verifies transactions with digital signatures, and replicates real-world blockchain structure within a limited code environment.
-				        		<ul>	
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Interactive to create wallets with new Wallet();</li>
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Transact via Block.addTransaction(walletA.sendFunds(walletP.publicKey, 20));</li>
-				        		</ul>
-
-
-				        	</p>
-				        	<div class="project-links">
-				        		<a href="https://github.com/aiea-nglnx/DuckBlockChain.git" class="link-btn">View Code</a>
-				        	</div>
-				    	</div>
-					</div>
-				</div>
-			</article>
-
-			<article class="project-card">
-				<div class="project-content">
-					<div class="project-preview">
-						<a href="https://github.com/HACC25/MAKFR.git" target="_blank">
-							<img class="proj" src="https://picsum.photos/700/400?grayscale">
-						</a>
-					</div>
-					
-					<div class="project-text">
-						<h3 class="project-title">Hawaii Annual Code Challenge - MAKFR</h3>
-
-						<div class="bar">
-						</div>
-						<div class="project-tech">
-							<div class="pill">React<i class="fa-brands fa-react" id="project-icon"></i></div>	
-							<div class="pill">Vite<img src="https://simpleicons.org/icons/vite.svg" id="project-iconimg"></div>	
-							<div class="pill">Typescript<i class="fa-brands fa-typescript" id="project-icon"></i></div>
-							<div class="pill">Tailwind CSS<i class="fa-brands fa-tailwind-css" id="project-icon"></i></div>	
-							<div class="pill">NodeJS<i class="fa-brands fa-node-js" id="project-icon"></i></div>
-							<div class="pill">Express<img src="https://simpleicons.org/icons/express.svg" id="project-iconimg"></div>
-							<div class="pill">Firebase<img src="https://simpleicons.org/icons/firebase.svg" id="project-iconimg"></div>
-							<div class="pill">Gemini<img src="https://simpleicons.org/icons/googlegemini.svg" id="project-iconimg"></div>
-						</div>
-
-						<div class="project-info">
-				        	<p class="project-desc">This streamlines the outdated hiring process by using AI to simplify applications, summarize resumes, and support faster, clearer decision‑making for employers
-				        		<ul>	
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>AI-powered resume summarization for faster applicant evaluation</li>
-				        			<li><em><i class="fa-solid fa-caret-right" id="list-icon"></i></em>Integration of open-source text parsing tools with AI for enhanced data extraction</li>
-				        		</ul>
-
-				        	</p>
-				        	<div class="project-links">
-				        		<a href="https://github.com/HACC25/MAKFR.git" class="link-btn">View Code</a>
-				        	</div>
-				    	</div>
-					</div>
-				</div>
-			</article>
-		</div>
+		
 	</section>	
 
 	<section class="qu-section">
@@ -590,5 +597,81 @@
 		  images.forEach((image) => observer.observe(image));
 		});
 	</script>
+
+	<script>
+		(() => {
+		  const buttons = [...document.querySelectorAll(".projects-list .project")];
+		  const previewCards = [...document.querySelectorAll(".stack-card")];
+		  const detailPanels = [...document.querySelectorAll(".project-details")];
+		  const stage = document.querySelector("#project-stage");
+		  const stageLink = document.querySelector("#stack-link");
+		  const stageNote = document.querySelector("#stage-note");
+
+		  const projectLinks = [
+		    { href: "https://boardridershawaii.com/", label: "Open Boardriders Hawaii live site" },
+		    { href: "", label: "Smellcast project link not added yet" },
+		    { href: "https://github.com/HACC25/MAKFR.git", label: "Open MAKFR on GitHub" },
+		    { href: "https://github.com/aiea-nglnx/FishLine-Futures.git", label: "Open Fishline Futures on GitHub" }
+		  ];
+
+		  if (!stage || buttons.length !== detailPanels.length) return;
+
+		  function selectProject(index) {
+		    buttons.forEach((button, i) => {
+		      const active = i === index;
+		      button.classList.toggle("is-active", active);
+		      button.setAttribute("aria-pressed", String(active));
+		    });
+
+		    previewCards.forEach((card, i) => {
+		      const depth = (i - index + previewCards.length) % previewCards.length;
+		      card.dataset.stackDepth = String(depth);
+		      card.setAttribute("aria-hidden", String(i !== index));
+		    });
+
+		    detailPanels.forEach((panel, i) => {
+		      panel.hidden = i !== index;
+		    });
+
+		    const project = projectLinks[index];
+		    stageLink.setAttribute("aria-label", project.label);
+
+		    if (project.href) {
+		      stageLink.href = project.href;
+		      stageLink.target = "_blank";
+		      stageLink.rel = "noopener noreferrer";
+		    } else {
+		      stageLink.removeAttribute("href");
+		      stageLink.removeAttribute("target");
+		      stageLink.removeAttribute("rel");
+		    }
+
+		    stageNote.firstChild.textContent =
+		      String(index + 1).padStart(2, "0") + " — " +
+		      String(buttons.length).padStart(2, "0") + " ";
+
+		    stage.classList.remove("is-changing");
+		    void stage.offsetWidth;
+		    stage.classList.add("is-changing");
+		  }
+
+		  buttons.forEach((button, index) => {
+		    button.addEventListener("click", () => selectProject(index));
+		    button.addEventListener("focus", () => selectProject(index));
+		    button.addEventListener("pointerenter", () => {
+		      if (matchMedia("(hover: hover)").matches) selectProject(index);
+		    });
+		  });
+
+		  document.querySelector(".projects-list").addEventListener("keydown", event => {
+		    if (!["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) return;
+		    event.preventDefault();
+		    const direction = ["ArrowDown", "ArrowRight"].includes(event.key) ? 1 : -1;
+		    const current = buttons.findIndex(button => button.classList.contains("is-active"));
+		    buttons[(current + direction + buttons.length) % buttons.length].focus();
+		  });
+		})();
+	</script>
+	
 </body>
 </html>
