@@ -109,7 +109,6 @@ body {
 
 .name {
 	margin-left: 100px;
-	padding-top: 	100px;
 	font-family: 'BBH Hegarty';
 	font-size: 4.1rem;
 	letter-spacing: .15rem;
@@ -118,21 +117,34 @@ body {
 	animation: focus-in-expand-fwd 1.2s ease-out both;
 }
 
+.name span {
+	display: block;
+	color: #833967;
+}
+
 .contact-list {
-	margin-left: 100px;
-	padding-top: 25px;
 	display: flex;
-	flex-direction: row;
-	gap: 35px;
-	flex-wrap: nowrap;
+	align-items: center;
+	gap: 23px;
+	margin: 1.1rem 0 0;
+	margin-left: 5.7rem;
 }
 .contact-link {
+	display: inline-flex;
+	text-decoration: none;
+	align-items: center;
+	justify-content: center;
+	min-width: 35px;
+	height: 36px;
 	position: relative;
-  bottom: 0;
   transition: all 150ms;
-	font-size: 2.5rem;
+	font-size: 2rem;
 	color: #833967;
 	transition: 0.2s ease;
+}
+
+.contact-link img {
+	height: auto;
 }
 
 .contact-link:hover {
@@ -165,10 +177,109 @@ body {
 	color: #4C1F44;
 }
 
+.eyebrow {
+	display: flex;
+	margin-left: 5rem;
+	padding-top: 	6rem;
+	align-items: center;
+	gap: 10px;
+	color: #833967;
+	font-size: .75rem;
+	font-weight: 800;
+	letter-spacing: .15em;
+	text-transform: uppercase;
+	font-family: 'Figtree';
+}
+
+.eyebrow::before {
+	content: "";
+	width: 28px;
+	height: 2px;
+	background: #B9648C;
+}
+
+.note span {
+	display: inline-flex;	
+	align-items: center;
+	gap: 20px;
+}
+
+.note {
+	flex-wrap: wrap;
+	display: flex;
+	align-items: center;
+	column-gap: 2rem;
+	row-gap: 2rem;
+	margin-left: 6rem;
+	margin-top: 45px;
+	color: #806778;
+	font-size: .8rem;
+	letter-spacing: .13em;
+	font-weight: 800;
+	text-transform: uppercase;
+	font-family: 'Figtree';
+}
+
+#note2 {
+	margin-top: 15px;
+}
+
+.actions {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin-top: 27px;
+	margin-left: 5.5rem;
+}
+
+.primary {
+	background: #4C1F44;
+	color: #F7F5ED;
+}
+
+.secondary {
+	border: 1px solid #4c1f4426;
+	background: #ffffff70;
+	color: #4C1F44;
+}
+
+.button {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	border-radius: 99px;
+	padding: 14px 19px;
+	text-align: center;
+	text-decoration: none;
+	font-family: 'Figtree';
+	font-weight: 800;
+	font-size: .95rem;
+	transition: transform .2s, box-shadow .2s, background .2s;
+}
+
+.button:hover {
+	background: #833967;
+}	
+
+.secondary:hover {
+	color: #F7F5ED;
+}
+
+.live-dot {
+	width: 9px;
+	height: 9px;
+	background: #8f9c68;
+	border-radius: 50%;
+	box-shadow: 0 0 0 5px #8f9c6820;
+}
+
+
+
 /* TAGLINE CSS */
 .tagline {
-	padding-top: 25px;
-	font-size: 1.8rem;
+	padding-top: 15px;
+	padding-bottom: 15px;
+	font-size: 1.7rem;
 	font-family: 	'Figtree';
 	font-weight: 700;
 	white-space: 	nowrap;
@@ -187,6 +298,191 @@ body {
   line-height: 	2rem;
 	white-space: 	nowrap;
 
+}
+
+/* FLOWER */
+.home-botanical {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  right: 5%;
+  width: min(38vw, 430px);
+  height: 72vh;
+  margin: 0;
+  transform: translateY(-50%);
+}
+
+.vine-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.vine-art .stem {
+  fill: none;
+  stroke: #4C1F44;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.74;
+}
+
+.vine-art .fine-stem {
+  fill: none;
+  stroke: #634052;
+  stroke-width: 0.72;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.42;
+}
+
+.vine-art .leaf {
+  fill: rgba(229, 199, 213, 0.06);
+  stroke: #634052;
+  stroke-width: 1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.vine-art .vein,
+.vine-art .petal-vein {
+  fill: none;
+  stroke: #833967;
+  stroke-width: 0.65;
+  stroke-linecap: round;
+  opacity: 0.48;
+}
+
+.vine-art .petal {
+  fill: rgba(229, 199, 213, 0.06);
+  stroke: #634052;
+  stroke-width: 0.92;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.78;
+  transition: fill 0.3s ease;
+}
+
+.vine-art .petal-ghost {
+  fill: none;
+  stroke: #833967;
+  stroke-width: 0.72;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.26;
+}
+
+.vine-art .stamen {
+  fill: none;
+  stroke: #634052;
+  stroke-width: 0.8;
+  stroke-linecap: round;
+}
+
+.vine-art .flower-center {
+  fill: #B9648C;
+  opacity: 0.62;
+}
+
+.home-botanical .main-vine {
+  stroke-dasharray: 1100;
+  stroke-dashoffset: 1100;
+  animation: draw-vine 3.1s 0.2s ease forwards;
+}
+
+.home-botanical .branch {
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+  animation: draw-vine 2.4s 0.8s ease forwards;
+}
+
+.home-botanical .bloom {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: flower-open 0.8s ease forwards;
+}
+
+.home-botanical .bloom:nth-of-type(2) { animation-delay: 1.2s; }
+.home-botanical .bloom:nth-of-type(3) { animation-delay: 1.55s; }
+.home-botanical .bloom:nth-of-type(4) { animation-delay: 1.9s; }
+
+.home-botanical:hover .petal {
+  fill: rgba(229, 199, 213, 0.24);
+}
+
+.home-botanical {
+  position: absolute;
+  right: 7%;
+  width: min(34vw, 390px);
+  height: 68vh;
+  isolation: isolate;
+}
+
+.home-botanical::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 88%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(131, 57, 103, 0.24);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.vine-art .wisps {
+  fill: none;
+  stroke: #634052;
+  stroke-width: 0.65;
+  stroke-linecap: round;
+  opacity: 0.38;
+}
+
+@keyframes draw-vine {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes flower-open {
+  from { opacity: 0; scale: 0.78; }
+  to { opacity: 1; scale: 1; }
+}
+
+@media (max-width: 800px) {
+  .portfolio-section {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .home-botanical {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: min(82vw, 350px);
+    height: 460px;
+    margin: 1rem auto 5rem;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-botanical *,
+  .home-botanical *::before,
+  .home-botanical *::after {
+    animation: none !important;
+  }
+
+  .home-botanical .main-vine,
+  .home-botanical .branch {
+    stroke-dashoffset: 0;
+  }
+
+  .home-botanical .bloom {
+    opacity: 1;
+  }
 }
 
 /* ABOUT */
@@ -554,7 +850,6 @@ body {
 	align-items: left;
 	align-items: center;
 	margin-bottom: 40px;
-
 }
 
 .card-header {
@@ -730,6 +1025,18 @@ body {
 .projects-list li {
 	margin: 0;
 	padding: 0;
+}
+
+.note {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 32px;
+	color: #806778;
+	font-size: .78rem;
+	letter-spacing: .13em;
+	font-weight: 800;
+	text-transform: upperase;
 }
 
 .project {
