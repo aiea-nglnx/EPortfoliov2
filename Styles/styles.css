@@ -125,7 +125,7 @@ body {
 .contact-list {
 	display: flex;
 	align-items: center;
-	gap: 23px;
+	gap: 28px;
 	margin: 1.1rem 0 0;
 	margin-left: 5.7rem;
 }
@@ -2081,6 +2081,15 @@ body {
 	font-weight: 200;
 	border-radius: 20px;
 	color: #4C1F44;
+}
+
+.ed-card, .skill-card {
+	transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.ed-card:hover, .skill-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 22px 44px rgba(76,31,68,.16);
 }
 
 /* SLIDE IN ANIMATION */
