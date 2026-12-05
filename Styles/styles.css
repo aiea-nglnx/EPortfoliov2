@@ -1382,12 +1382,13 @@ body {
 
 /* EDUCATION SECTION */
 .ed-section {
-	display: flex;
-	position: relative;
-	overflow: hidden;
-	padding: 60px 20px;
-	flex-direction: column;
 	margin: 0 auto;
+	position: relative;
+	isolation: isolate;
+	min-height: 0;
+	padding: clamp(5rem, 9vw, 8rem) clamp(1.25rem, 7vw, 7rem);
+	overflow: hidden;
+	flex-direction: column;
 	background: 	#DFB9CA;
 }
 
@@ -1405,28 +1406,37 @@ body {
 }
 
 .ed-header {
-	margin: 	auto;
 	display: flex;
-	justify-content: center;
-	align-items: center;
+	justify-content: flex-start;
+	align-items: flex-start;
+	gap: .5rem;
+	margin: 0 0 clamp(1.5rem, 4vw, 2.5rem);
 	flex-direction: column;
 }
 
+.ed-header .kicker {
+	display: block;
+	color: #833967; 
+	font:600 .85rem "Figtree";
+	letter-spacing: .12em;
+}
+
+.ed-header .title {
+	text-align: left;
+	margin:.15rem 0; 
+	color:#4C1F44; 
+	font-family:'BBH Hegarty';
+	font-size:clamp(2.3rem,5vw,5rem); 
+	line-height:1.04;
+}
+
 .ed-header p {
-	margin-top: 	-1rem;
 	font-family: 'Figtree';
 	font-weight: 500;
 	color: #4C1F44;
-	font-size: 1.4rem;
+	font-size: 1.2rem;
 }
 
-.ed-header span {
-	color: #634052;
-	font-style: 	italic;
-	font-weight: 	600;
-	font-family: 	'Figtree';
-	font-size: 	1rem;
-}
 
 .ed-section > *:not(.ed-bg) {
   position: relative;
