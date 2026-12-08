@@ -1594,16 +1594,49 @@ body {
 }
 
 /* ANOTHER TRANSITION */
+.qu-section, .ps-section {
+	box-sizing: border-box;
+	min-height: clamp(27rem 55vh, 42rem);
+	height: auto;
+	padding: clamp(4rem, 9vw, 8rem) clamp(1.25rem, 6vw, 6rem);
+	background:#4C1F44;
+}
 .qu-section {
 	display: flex;
 	position: relative;
 	overflow: hidden;
-	padding: 60px 20px;
+	padding:clamp(1.5rem,4vw,3.25rem);
 	height: 55vh;
 	flex-direction: column;
 	margin: 0 auto;
 	align-items: center;
 	justify-content: center;
+}
+
+.quote-kicker {
+	display: inline-flex;
+	align-items: center;
+	gap: .7rem;
+	margin-bottom: 1.25rem;
+	color: #F0DC35;
+	font: 700 .8rem 'Figtree';
+	letter-spacing: .18em;
+	text-transform: 	uppercase;
+}
+
+.quote-close {
+	max-width: 62rem;
+	border-left: 2px solid rgba(229, 199, 213, .72);
+	text-align: left;
+}
+
+.quote-kicker::before,
+.quote-kicker::after {
+	content: "";
+	width: 1.6rem;
+	height: 1px;
+	background:  #E5C7D5;
+	opacity: .8;
 }
 
 #qu-bg {
@@ -1642,10 +1675,10 @@ body {
 .ps-section {
   position: relative;
   z-index: 2;
-	height: 55vh;
 	display: flex;
 	align-items: 	center;
 	justify-content: center;
+	height: auto;
 }
 
 #ps-bg {
@@ -1672,20 +1705,28 @@ body {
 }
 
 .quote {
-	display: block;
-	text-align: center;
+	width:min(100%,68rem);
+	box-sizing:border-box;
+	margin:auto;
+	padding:clamp(1.5rem,4vw,3.25rem);
+	display: block;	
 	position: relative;
-	margin: 	auto 0;
-	margin-left: 	0;
-	margin-right: 0;
 	top: 0;
   font-family: "Figtree";
 	font-weight: 700;
+	color: #F7F5ED;
 	font-size: 1rem;
-	width: 70vw;
+	text-shadow: 0 2px 24px rgba(36, 16, 32, .24);
 	z-index: 	3;
-	color: #4d3831;
+}
 
+.quote h1 {
+	max-width: 58rem;
+	margin: 0 auto;
+	color:#F7F5ED;
+	font:700 clamp(1.2rem,3.3vw,3.1rem)/1.2 'Figtree',sans-serif;
+	letter-spacing:-.025em;
+	text-wrap:balance;
 }
 
 .quote h4 {
@@ -1695,6 +1736,36 @@ body {
 	font-style: italic;
 	color: 	#4d3831;
 }
+
+.quote h1 q { quotes:"“" "”" "‘" "’"; }
+.quote h1 q::before,
+.quote h1 q::after { color:#E5C7D5; }
+.quote h4 {
+	display:inline-flex;
+	align-items:center;
+	gap:.65rem;
+	margin:1.5rem 0 0;
+	color:#F0DCE5;
+	font:500 1rem 'Figtree',sans-serif;
+	font-style:italic;
+}
+
+.quote h4::before {
+	content:"";
+	width: 1.5rem;
+	height:1px;
+	background: #B9648C;
+}
+
+.quote-close {
+	max-width:62rem;
+	border-left:2px solid rgba(229,199,213,.72);
+	text-align:left;
+}
+
+.quote-close h1 { margin:0; }
+.quote-close .quote-kicker { margin-left:.15rem; }
+.quote-close h4 { margin-left:.15rem; }
 
 /* small responsive tweak to avoid overflow on narrow screens */
 /* =========================================================
