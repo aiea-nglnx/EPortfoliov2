@@ -829,9 +829,9 @@ body {
 	display: grid;
 	justify-content: start;
 	align-items: start;
-	grid-template-columns: repeat(2, minmax(0,500px));
+	grid-template-columns: repeat(3, minmax(0,420px));
 	margin-left: 5.5rem;
-	gap: 2rem;
+	gap: 1.5rem;
 }
 
 .skill-card {
@@ -839,7 +839,7 @@ body {
 	flex-direction: 	column;
 	overflow: 	hidden;
 	background: white;
-	padding: 40px 20px 40px;
+	padding: 30px 20px 30px;
 	box-shadow: 0 10px 25px #E4D8D8;
 	border-radius: 25px;
 }
@@ -850,7 +850,26 @@ body {
 	align-items: left;
 	align-items: center;
 	margin-bottom: 40px;
+	margin: 0 0 clamp(1.5rem,4vw,2.5rem);
 }
+
+.skills-header .title {
+	text-align: left;
+	margin:.15rem 0;
+	margin-left: 	5rem; 
+	color:#4C1F44; 
+	font-family:'BBH Hegarty';
+	font-size:clamp(2.3rem,5vw,5rem); 
+	line-height:1.04;
+}
+
+.skills-header .subtitle {
+	max-width: 42rem;
+	margin: .35rem 0 0;
+	color: #634052;
+	font: 500 1.1rem/1.55 'Figtree';
+}
+
 
 .card-header {
 	display: flex;
@@ -1520,7 +1539,7 @@ body {
 	flex-direction: 	column;
 	overflow: 	hidden;
 	background: white;
-	padding: 30px 20px 30px;
+	padding: 30px 35px 30px;
 	box-shadow: 0 10px 25px #E4D8D8;
 	border-radius: 25px;
 }
